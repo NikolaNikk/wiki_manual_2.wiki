@@ -7,7 +7,7 @@
 1.2 [Files from github](#history)<br>
 1.3 [Link to website](#link)<br>
 1.4 [Text](#text)<br>
-1.5 [youtue video](#youtube-video)<br>
+1.5 [Youtube video](#youtube-video)<br>
 
 
 ## TABLE
