@@ -1,6 +1,6 @@
 # The Great Wall of China
 
-#Table of Contents
+# Table of Contents
 
 1.[The Great Wall of China](#the-great-wall-of-china)<br>
 1.1 [Table](#table)<br>
