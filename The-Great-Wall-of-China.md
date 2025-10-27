@@ -4,10 +4,10 @@
 
 1.[The Great Wall of China](#the-great-wall-of-china)<br>
 1.1 [Table](#table)<br>
-1.2 [Files](#history)<br>
-1.3 [Link](#link)<br>
+1.2 [Files from github](#history)<br>
+1.3 [Link to website](#link)<br>
 1.4 [Text](#text)<br>
-1.5 [Video](#youtube-video)<br>
+1.5 [youtue video](#youtube-video)<br>
 
 
 ## TABLE
