@@ -33,7 +33,7 @@
 _ITALIC_<br>
 <ins>UNDERLINE</ins><br>
 <ins>**_COMBINATION OF BOLD+ITALIC+UNDERLINE_**</ins><br>
-ALL THREE SEPARATE /**BOLD**/_ITALIC_ /<ins>UNDERLINE</ins> <br>
+ALL THREE SEPARATE / **BOLD** / _ITALIC_ / <ins>UNDERLINE</ins> <br>
 
 ## Youtube Video
 
