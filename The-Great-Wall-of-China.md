@@ -21,9 +21,9 @@
 
 **BOLD**<br>
 _ITALIC_<br>
-<ins>UDERLINE<ins><br>
+<ins>UNDERLINE</ins><br>
 <ins>**_COMBINATION OF BOLD+ITALIC+UNDERLINE_**</ins><br>
-ALL THREE SEPARATE IN THE SAME SENTENCE /**BOLD**/_ITALIC_ / <ins>UNDERLINE</ins><br>
+ALL THREE SEPARATE IN THE SAME SENTENCE /**BOLD**/_ITALIC_ /<ins>UNDERLINE</ins> <br>
 
 ## Youtube Video
 
