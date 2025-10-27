@@ -2,7 +2,8 @@
 # The Great Wall of China
 ## History
 
-![image]()
+![image](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.jpg)
+[History of The Great Wall of Chine](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.txt)
 
 ## TABLE
 
