@@ -24,7 +24,7 @@
 [History of The Great Wall of Chine](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.txt)
 
 ## Link
-Source : [Britanica](https://www.britannica.com/topic/Great-Wall-of-China)
+Source : [Britannica](https://www.britannica.com/topic/Great-Wall-of-China)
 
 ## Text
 
