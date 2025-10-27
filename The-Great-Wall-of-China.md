@@ -15,10 +15,9 @@
 
 ## Link
 ### Source
-
 [Britanica](https://www.britannica.com/topic/Great-Wall-of-China)
 
-##Text
+## Text
 
 **BOLD**<br>
 _ITALIC_<br>
