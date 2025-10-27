@@ -1,9 +1,4 @@
-
 # The Great Wall of China
-## History
-
-![image](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.jpg)
-[History of The Great Wall of Chine](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.txt)
 
 ## TABLE
 
@@ -13,9 +8,28 @@
 | text1 | text2 | text3 |
 | text1 | text2 | text3 |
 
+## History
+
+![image](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.jpg)<br>
+[History of The Great Wall of Chine](https://github.com/NikolaNikk/wiki_manual_2/blob/main/gwc.txt)
+
+## Link
+### Source
+
+[Britanica](https://www.britannica.com/topic/Great-Wall-of-China)
+
+##Text
+
+**BOLD**<br>
+_ITALIC_<br>
+<ins>UDERLINE<ins><br>
+<ins>**_COMBINATION OF BOLD+ITALIC+UNDERLINE_**</ins><br>
+ALL THREE SEPARATE IN THE SAME SENTENCE /**BOLD**/_ITALIC_ / <ins>UNDERLINE</ins><br>
+
 ## Youtube Video
 
 <div>
    <a href="https://www.youtube.com/watch?v=23oHqNEqRyo">
    <img src="https://i.ytimg.com/vi/23oHqNEqRyo/hqdefault.jpg?sqp=-oaymwEnCNACELwBSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCsPgiF4_6NlnwmlpSUEYgBUiIiEg">
 </div>
+
